@@ -6,7 +6,7 @@
 - Website: https://agiantleapproduction.github.io/Starlane/
 - Platform: iPhone, iOS 17 or later; works with Apple CarPlay. Not available on Android.
 - Category: Navigation, Travel. Age rating 4+.
-- Developer: Edow Jiru (@agiantleapproduction)
+- Developer: Edow Jiru
 
 ## Worlds (10)
 
