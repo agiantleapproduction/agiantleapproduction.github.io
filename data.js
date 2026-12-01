@@ -77,8 +77,8 @@ window.PROJECTS = [
   {
     id: "magicmaps",
     name: "Magic Maps",
-    status: "dev",
-    tagline: "3D GPS navigation on real roads. Launching soon on iPhone and CarPlay.",
+    status: "live",
+    tagline: "3D GPS navigation on real roads, on the App Store for iPhone and CarPlay.",
     description:
       "Magic Maps turns your drive into a 3D world: fly a starship through space, soar a plane above the clouds, or ride through a storybook arcade town, all on real roads. Turn-by-turn directions with spoken guidance, CarPlay with a Dashboard view, a Live Activity and live traffic. A custom 3D world engine renders OpenStreetMap vector tiles, and routes come from Valhalla through a Cloudflare Worker that only answers genuine devices (App Attest, signed requests, replay protection), so the app ships no API keys.",
     tech: ["Swift", "SwiftUI", "SceneKit", "CarPlay", "ActivityKit", "StoreKit", "OpenStreetMap", "Valhalla", "Cloudflare Workers", "App Attest"],
@@ -91,7 +91,10 @@ window.PROJECTS = [
       "assets/magicmaps-5-roads.jpg",
       "assets/magicmaps-carplay.jpg",
     ],
-    links: [{ label: "Visit the website", url: "https://agiantleapproduction.github.io/Starlane/" }],
+    links: [
+      { label: "Get it on the App Store", url: "https://apps.apple.com/us/app/magic-maps-3d-gps-navigation/id6832338196" },
+      { label: "Visit the website", url: "https://agiantleapproduction.github.io/Starlane/" },
+    ],
     color: 0x7ff0ff,
   },
 ];
