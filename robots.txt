@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://agiantleapproduction.github.io/sitemap.xml
-Sitemap: https://agiantleapproduction.github.io/Starlane/sitemap.xml

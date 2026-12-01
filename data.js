@@ -93,7 +93,7 @@ window.PROJECTS = [
     ],
     links: [
       { label: "Get it on the App Store", url: "https://apps.apple.com/us/app/magic-maps-3d-gps-navigation/id6832338196" },
-      { label: "Visit the website", url: "https://agiantleapproduction.github.io/Starlane/" },
+      { label: "Visit the website", url: "https://magic-maps-3d-gps-navigation.github.io/" },
     ],
     color: 0x7ff0ff,
   },
