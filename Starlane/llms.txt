@@ -12,7 +12,7 @@
 
 - Space: a starship on glowing lanes; buildings become orbital stations
 - Sky: a plane above the clouds
-- Storybook Town: a bright town with gold coins to collect
+- Storybook Town: a bike, a skateboard or a scooter through a bright town, collecting gold coins
 - Christmas: gingerbread houses, candy-cane roads, Santa's sleigh, an elf on a sled
 - Boutique Street: pastel shops, a pink convertible, a retro scooter
 - Princess Kingdom: castles, a unicorn, a royal carriage
