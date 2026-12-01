@@ -6,7 +6,7 @@
     { id: 'sky', name: 'Sky', ride: 'duster', rides: 'Crop Duster · Private Jet · Fighter Jet',
       line: 'Glide a plane over a world of clouds, following every real turn below.',
       bg: 'linear-gradient(160deg,#2f8ff0 0%,#62b6ff 55%,#a9dcff 100%)' },
-    { id: 'arcade', name: 'Storybook Town', ride: null, rides: 'Bike · Skateboard · Scooter',
+    { id: 'arcade', name: 'Storybook Town', ride: 'bike', rides: 'Bike · Skateboard · Scooter',
       line: 'A bright storybook town. Ride a bike, a skateboard or a scooter and collect gold coins along the way.',
       bg: 'linear-gradient(160deg,#ff9f43 0%,#ffbe4d 50%,#ffd86b 100%)' },
     { id: 'christmas', name: 'Christmas', ride: 'sleigh', rides: "Santa's Sleigh · Elf Sled",
