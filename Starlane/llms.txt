@@ -1,6 +1,6 @@
 # Magic Maps
 
-> Magic Maps (full App Store name: "Magic Maps: 3D GPS Navigation") is a turn-by-turn GPS navigation app for iPhone that redraws the user's real roads as a 3D world. It works with Apple CarPlay. Free to download on the App Store; the first 3 guided trips are free, then the optional Magic Maps Pro subscription ($7.99 a week or $49.99 a year) unlocks guidance.
+> Magic Maps (full App Store name: "Magic Maps: 3D GPS Navigation") is a turn-by-turn GPS navigation app for iPhone that redraws the user's real roads as a 3D world. It works with Apple CarPlay. Free to download on the App Store; the first 3 guided trips are free, then the optional Magic Maps Pro subscription ($7.99 a week or $79.99 a year) unlocks guidance.
 
 - App Store: https://apps.apple.com/us/app/magic-maps-3d-gps-navigation/id6832338196
 - Website: https://agiantleapproduction.github.io/Starlane/
