@@ -1,0 +1,7 @@
+# Edow Jiru (agiantleapproduction)
+
+> iOS developer. Apps: Magic Maps (3D GPS navigation for iPhone and CarPlay) and NOW (meditation).
+
+- Magic Maps website: https://agiantleapproduction.github.io/Starlane/
+- Magic Maps details: https://agiantleapproduction.github.io/Starlane/llms.txt
+- Magic Maps on the App Store: https://apps.apple.com/us/app/magic-maps-3d-gps-navigation/id6832338196

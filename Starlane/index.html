@@ -65,19 +65,39 @@
         "Live Activity and Dynamic Island directions",
         "10 themed 3D worlds with their own vehicles"
       ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "Free to download. Browsing every world is free and the first 3 guided trips are free; Magic Maps Pro is an optional subscription."
-      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free download",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free to download. Browsing every world is free and the first 3 guided trips are free."
+        },
+        {
+          "@type": "Offer",
+          "name": "Magic Maps Pro, weekly",
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "7.99", "priceCurrency": "USD", "billingDuration": "P1W" },
+          "description": "Optional subscription: turn-by-turn guidance, Apple CarPlay guidance and every vehicle in every world."
+        },
+        {
+          "@type": "Offer",
+          "name": "Magic Maps Pro, yearly",
+          "price": "49.99",
+          "priceCurrency": "USD",
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "49.99", "priceCurrency": "USD", "billingDuration": "P1Y" },
+          "description": "Optional subscription: turn-by-turn guidance, Apple CarPlay guidance and every vehicle in every world."
+        }
+      ],
       "author": { "@id": "https://agiantleapproduction.github.io/Starlane/#developer" },
       "publisher": { "@id": "https://agiantleapproduction.github.io/Starlane/#developer" }
     },
     {
-      "@type": "Organization",
+      "@type": "Person",
       "@id": "https://agiantleapproduction.github.io/Starlane/#developer",
-      "name": "agiantleapproduction",
+      "name": "Edow Jiru",
+      "alternateName": "agiantleapproduction",
       "url": "https://agiantleapproduction.github.io/"
     },
     {
@@ -96,7 +116,7 @@
         { "@type": "Question", "name": "Is Magic Maps a real GPS app?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. Magic Maps gives real turn-by-turn directions with spoken instructions, lane guidance, speed limits, live traffic, route options, up to 5 stops per trip and options to avoid tolls, highways or ferries. It also plans cycling and walking routes." } },
         { "@type": "Question", "name": "Is Magic Maps free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Magic Maps is free to download. Browsing the map in every world is free and your first 3 guided trips are free. After that, the optional Magic Maps Pro subscription unlocks turn-by-turn guidance, Apple CarPlay guidance and every vehicle in every world. You can cancel any time in your iPhone's Settings." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Magic Maps is free to download. Browsing the map in every world is free and your first 3 guided trips are free. After that, the optional Magic Maps Pro subscription ($7.99 a week or $49.99 a year) unlocks turn-by-turn guidance, Apple CarPlay guidance and every vehicle in every world. You can cancel any time in your iPhone's Settings." } },
         { "@type": "Question", "name": "What worlds can I drive through in Magic Maps?",
           "acceptedAnswer": { "@type": "Answer", "text": "There are 10 worlds: Space (a starship on glowing lanes), Sky (a plane above the clouds), Storybook Town (a bike, a skateboard or a scooter, collecting gold coins), Christmas (Santa's sleigh and an elf on a sled), Boutique Street (a pink convertible and a retro scooter), Princess Kingdom (a unicorn and a royal carriage), Dinosaur Jungle (a long-neck dinosaur, a Gorgosaurus and a safari jeep), Wild West (a horse and a stagecoach), Underwater (a submarine and a sea turtle) and Pirate Islands (a pirate ship or a raft)." } },
         { "@type": "Question", "name": "Does Magic Maps work with Apple CarPlay?",
@@ -261,8 +281,8 @@
       </ul>
     </div>
     <div class="cp-stack" aria-hidden="true">
-      <figure class="dash d1"><img src="img/cp-space-nav.webp" alt="" loading="lazy" width="1100" height="660"></figure>
-      <figure class="dash d2"><img src="img/cp-sky-dash.webp" alt="" loading="lazy" width="1100" height="660"></figure>
+      <figure class="dash d1"><img src="img/cp-space-nav.webp" alt="Magic Maps on Apple CarPlay: turn-by-turn navigation in the Space world" loading="lazy" width="1100" height="660"></figure>
+      <figure class="dash d2"><img src="img/cp-sky-dash.webp" alt="Magic Maps in the Apple CarPlay Dashboard, Sky world next to music" loading="lazy" width="1100" height="660"></figure>
       <img class="ride ride-cp" src="img/v-duster.webp" alt="" loading="lazy">
     </div>
   </div>
@@ -305,7 +325,7 @@
     </details>
     <details>
       <summary>Is Magic Maps free?</summary>
-      <p>Magic Maps is free to download. Browsing the map in every world is free and your first 3 guided trips are free. After that, the optional Magic Maps Pro subscription unlocks turn-by-turn guidance, Apple CarPlay guidance and every vehicle in every world. Cancel any time in your iPhone's Settings.</p>
+      <p>Magic Maps is free to download. Browsing the map in every world is free and your first 3 guided trips are free. After that, the optional Magic Maps Pro subscription ($7.99 a week or $49.99 a year) unlocks turn-by-turn guidance, Apple CarPlay guidance and every vehicle in every world. Cancel any time in your iPhone's Settings.</p>
     </details>
     <details>
       <summary>What worlds can I drive through?</summary>
